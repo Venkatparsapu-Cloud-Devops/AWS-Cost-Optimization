@@ -197,4 +197,4 @@ Cloud becomes **efficient, predictable, and sustainable**.
 - FinOps Foundation Best Practices
 
 ## Prepared by:
-*Shaik Moulali*
+*Venkatesh*
